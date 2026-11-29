@@ -1,0 +1,29 @@
+{
+  "key": "pt_BR-faber-medium",
+  "name": "faber",
+  "num_speakers": 1,
+  "speaker_id_map": {},
+  "files": {
+    "pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx": {
+      "size_bytes": 63221984,
+      "md5_digest": "9bf6f0670e3651512a786434bd0a6efe"
+    },
+    "pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx.json": {
+      "size_bytes": 6257,
+      "md5_digest": "ab7990a354da6eca95f2f259f8f6464a"
+    },
+    "pt/pt_BR/faber/medium/MODEL_CARD": {
+      "size_bytes": 456,
+      "md5_digest": "2f11a9efed64d60f057228057893e649"
+    }
+  },
+  "language": {
+    "code": "pt_BR",
+    "family": "pt",
+    "name_english": "Portuguese"
+  },
+  "audio": {
+    "quality": "Medium",
+    "sample_rate": 22050
+  }
+}
